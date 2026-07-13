@@ -1,0 +1,78 @@
+{
+  "subject": "Joe Tojek, Ph.D. — Educational Technology Consultant",
+  "built_by": "Hermes Agent (tik1)",
+  "build_date": "2026-07-12",
+  "disclaimer": "Practice portfolio piece. Not affiliated with or endorsed by Joe Tojek.",
+  "images": {
+    "theorg_profile.jpg": {
+      "source": "https://cdn.theorg.com/ad559b95-df7d-4a41-b896-495c1a2e6b38_thumb.jpg",
+      "description": "Profile photo from TheOrg.com (Think Systems org chart)"
+    },
+    "rocketreach_profile.jpg": {
+      "source": "https://d2gjqh9j26unp0.cloudfront.net/profilepic/d3a7ecd64208f46fc5a36b1e70e500fd",
+      "description": "Profile photo from RocketReach"
+    },
+    "slideshare_profile.jpg": {
+      "source": "https://cdn.slidesharecdn.com/profile-photo-joetojekphd-96x96.jpg",
+      "description": "Profile photo from SlideShare"
+    },
+    "academia_gravatar.jpg": {
+      "source": "https://gravatar.com/avatar/b95cf2b5371e89bdf11ced63a2d3c58c?s=200",
+      "description": "Gravatar from Academia.edu profile"
+    },
+    "think_systems_logo.jpg": {
+      "source": "https://cdn.theorg.com/83621220-4637-43c7-92d2-29895b48e7eb_thumb.jpg",
+      "description": "Think Systems logo from TheOrg.com"
+    },
+    "slide_machinima_01.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-1-320.jpg",
+      "description": "Slide 1: Title — Scenario Media Development Using Machinima / Second Life / Celtx"
+    },
+    "slide_machinima_02.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-2-320.jpg",
+      "description": "Slide 2: What is Machinima?"
+    },
+    "slide_machinima_03.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-3-320.jpg",
+      "description": "Slide 3: What is Celtx?"
+    },
+    "slide_machinima_04.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-4-320.jpg",
+      "description": "Slide 4: What does it look like?"
+    },
+    "slide_machinima_05.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-5-320.jpg",
+      "description": "Slide 5: Timeline 2005-2009"
+    },
+    "slide_machinima_07.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-7-320.jpg",
+      "description": "Slide 7: Strengths"
+    },
+    "slide_machinima_08.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-8-320.jpg",
+      "description": "Slide 8: Weaknesses"
+    },
+    "slide_machinima_09.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-9-320.jpg",
+      "description": "Slide 9: Opportunities"
+    },
+    "slide_machinima_10.jpg": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/85/Scenario-Media-Development-using-Second-Life-Machinima-10-320.jpg",
+      "description": "Slide 10: Threats"
+    },
+    "slide_machinima_01_hires.webp": {
+      "source": "https://image.slidesharecdn.com/scenariomediadevelopment-12753294113033-phpapp02/75/Scenario-Media-Development-using-Second-Life-Machinima-1-2048.jpg",
+      "description": "High-res title slide (WebP format)"
+    }
+  },
+  "research_sources": [
+    "https://www.linkedin.com/in/joetojekphd",
+    "https://rocketreach.co/joe-tojek-email_3805739",
+    "https://theorg.com/org/think-systems/org-chart/joe-tojek",
+    "https://independent.academia.edu/JoeTojek",
+    "https://www.researchgate.net/profile/Joe-Tojek",
+    "https://www.slideshare.net/joetojekphd",
+    "https://patents.justia.com/inventor/john-stuppy",
+    "https://www.une.edu/sites/default/files/building_bridges_for_student_success_2016.pdf"
+  ]
+}
